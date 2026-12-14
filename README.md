@@ -1,51 +1,34 @@
-# Commercial Rent Agreement Bangladesh — Easy CV BD | বাণিজ্যিক ভাড়া চুক্তি ফরম্যাট
+# বাণিজ্যিক ভাড়া চুক্তি ফরম্যাট — Commercial Rent Agreement Bangladesh
 
-**Commercial rent agreement format and generator for shop/office in Bangladesh.** Prepare a commercial rent agreement with the Easy CV BD legal generator — owner, tenant, rent, advance, duration and conditions — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+দোকান, অফিস বা গুদাম ভাড়া নেওয়ার ক্ষেত্রে ভাড়া, অগ্রিম, মেয়াদ ও ব্যবহারের শর্ত লিখিত থাকলে ব্যবসা নিশ্চিন্তে চলে। Easy CV BD-এর এই generator দিয়ে মালিক, ভাড়াটিয়া ও জায়গার তথ্যসহ একটি পরিষ্কার **বাণিজ্যিক ভাড়া চুক্তি (commercial rent agreement)** তৈরি করে সাক্ষীসহ স্বাক্ষর করা যায়।
 
-**বাংলাদেশে দোকান/অফিসের জন্য বাণিজ্যিক ভাড়া চুক্তি ফরম্যাট ও জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে মালিক, ভাড়াটিয়া, ভাড়া, অগ্রিম, মেয়াদ ও শর্তসহ বাণিজ্যিক ভাড়া চুক্তি তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[বাণিজ্যিক ভাড়া চুক্তি তৈরি করুন](https://easycvbd.com/legal/commercial_rent_agreement.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/commercial_rent_agreement.php
+- **মালিক ও ভাড়াটিয়ার পরিচয়** — দুই পক্ষের নাম-ঠিকানা ও ব্যবসার বিবরণ
+- **জায়গার বিবরণ** — দোকান/অফিসের ঠিকানা ও কোন অংশ ভাড়া দেওয়া হচ্ছে
+- **মাসিক ভাড়া ও অগ্রিম** — ভাড়ার পরিমাণ, advance ও পরিশোধের নিয়ম
+- **মেয়াদ** — চুক্তি কতদিনের জন্য, নবায়নের শর্তসহ
+- **শর্তাবলি** — ব্যবহারের ধরন, বিল, রক্ষণাবেক্ষণ ও জায়গা ছাড়ার নোটিশ
+- **সাক্ষী ও স্বাক্ষর** — উভয় পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ মালিক, ভাড়াটিয়া ও জায়গার তথ্য পূরণ করুন।
+2. ভাড়া, অগ্রিম ও শর্ত যাচাই করে download/print করুন।
+3. সাক্ষীসহ স্বাক্ষর করে দুই পক্ষ এক কপি করে রাখুন।
 
-- Commercial/shop/office rent agreement format BD
-- Rent, advance, duration and condition sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**বাসা ভাড়া থেকে পার্থক্য কী?**
+বাণিজ্যিক চুক্তিতে ব্যবসার ধরন, মেয়াদ ও অগ্রিমের শর্ত বেশি বিস্তারিত থাকে।
 
-- BD-তে বাণিজ্যিক/দোকান/অফিস ভাড়া চুক্তি ফরম্যাট
-- ভাড়া, অগ্রিম, মেয়াদ ও শর্ত সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**স্ট্যাম্প পেপার লাগবে কি?**
+ভাড়া চুক্তিতে প্রায়ই স্ট্যাম্প ব্যবহৃত হয়; মেয়াদ অনুযায়ী যাচাই করুন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter owner, tenant and premises details. / মালিক, ভাড়াটিয়া ও জায়গার তথ্য দিন।
-3. Download/print; sign with witnesses. / ডাউনলোড/প্রিন্ট করে সাক্ষীসহ স্বাক্ষর করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-commercial rent agreement bangladesh, shop rent agreement format, বাণিজ্যিক ভাড়া চুক্তি, দোকান ভাড়া চুক্তিপত্র, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only; consult a lawyer.
-**Stamp paper?** Agreements are often on stamp paper; verify.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড; আইনজীবীর পরামর্শ নিন।
-**স্ট্যাম্প লাগবে কি?** চুক্তি প্রায়ই স্ট্যাম্পে হয়; যাচাই করুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
